@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+.container {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    text-align: center;
+}
+input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+}
+button {
+    padding: 8px 12px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background: darkblue;
+}
+/* General page style */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main container */
+.container {
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 350px;
+    text-align: center;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Heading */
+.container h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Input field */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+input:focus {
+    border-color: #6e8efb;
+    box-shadow: 0 0 8px rgba(110,142,251,0.4);
+}
+
+/* Button */
+button {
+    padding: 10px 15px;
+    background: linear-gradient(90deg, #6e8efb, #a777e3);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #5b7bfa, #9467e3);
+}
+
+/* Result text */
+#result {
+    margin-top: 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Suggestions list */
+#suggestions {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #555;
+    text-align: left;
+}
+#suggestions li {
+    padding: 5px;
+    background: #f7f7f7;
+    margin: 4px 0;
+    border-radius: 6px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* Strength bar wrapper */
+.strength-wrapper {
+    width: 100%;
+    height: 8px;
+    background: #ddd;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+/* Actual strength bar */
+#strengthBar {
+    height: 100%;
+    width: 0%;
+    border-radius: 5px;
+    transition: width 0.3s ease, background 0.3s ease;
+}
+
